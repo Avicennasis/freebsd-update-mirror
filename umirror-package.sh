@@ -18,7 +18,7 @@ if [ -z "${ID}" ]; then
 else
 	while read EID X Y; do
 		if [ "${EID}" = "${ID}" ]; then
-			echo "Error: ${ID} already exists, this may be not what you want."
+			echo "Error: ${ID} already exists, this may not be what you want."
 			exit 1
 		fi
 	done < "${PRIVDIR}/flist"
